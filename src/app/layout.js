@@ -4,6 +4,7 @@ import { Inter, Playfair_Display } from "next/font/google";
 import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
+import AnalyticsEvents from "@/components/analytics/AnalyticsEvents";
 import JsonLd from "@/components/seo/JsonLd";
 import content from "@/data/content.json";
 import { contact, waLink } from "@/lib/contact";
@@ -65,7 +66,7 @@ export default async function RootLayout({ children }) {
   // El link "#eventos" tiene que reflejar la MISMA fuente que la seccion (la
   // Google Sheet si esta configurada), no el events.json del build. `getEvents`
   // esta cacheado, asi que esto no agrega un segundo pedido a la hoja.
-  const items = navItems(content, await getEvents());
+  const items = navItems(content, await getEvents(), "/");
 
   return (
     // `suppressHydrationWarning`: el script JS_FLAG agrega la clase `js` a <html>
@@ -100,6 +101,7 @@ export default async function RootLayout({ children }) {
         <Footer items={items} />
         <WhatsAppFloat />
         <JsonLd />
+        <AnalyticsEvents />
       </body>
       {GTM_ACTIVO ? <GoogleTagManager gtmId={GTM_ID} /> : null}
     </html>

@@ -1,0 +1,265 @@
+{
+  "landings": [
+    {
+      "slug": "traslados-grupales-mar-del-plata",
+      "navLabel": "Traslados grupales",
+      "metaTitle": "Traslados grupales en Mar del Plata",
+      "metaDescription": "Traslados grupales en Mar del Plata para casamientos, congresos, delegaciones y empresas. Coordinamos las unidades que hagan falta. Cotizá por WhatsApp.",
+      "serviceType": "Traslados grupales",
+      "eyebrow": "Grupos, eventos y empresas",
+      "h1": "Traslados grupales en Mar del Plata",
+      "intro": [
+        "Si viajan varias personas juntas, lo mejor es que lleguen juntas. Coordinamos traslados grupales en Mar del Plata y desde Mar del Plata hacia otras ciudades, con el horario y el punto de encuentro acordados de antemano.",
+        "Contanos cuántos son, de dónde salen y a dónde van, y te respondemos por WhatsApp con la cotización y las unidades que hagan falta."
+      ],
+      "highlights": [
+        { "icon": "Users", "title": "Grupos de varios tamaños", "text": "Si son más de los que entran en un vehículo, coordinamos más de una unidad." },
+        { "icon": "Clock", "title": "Horarios acordados", "text": "Definimos de antemano el punto de encuentro y la hora de salida." },
+        { "icon": "CalendarCheck", "title": "Reservá con tiempo", "text": "Sobre todo en temporada y en fechas de mucha demanda, conviene agendar con anticipación." }
+      ],
+      "sections": [
+        {
+          "title": "Para qué tipo de grupos",
+          "bullets": [
+            "Casamientos y fiestas: traslado de invitados, de la familia y de los novios.",
+            "Congresos y eventos: delegaciones, disertantes y equipos de trabajo.",
+            "Empresas: viajes de equipos, visitas y salidas de trabajo.",
+            "Familias numerosas y grupos de amigos que viajan juntos."
+          ]
+        },
+        {
+          "title": "Cómo organizamos un traslado grupal",
+          "paragraphs": [
+            "Para cotizar necesitamos saber cuántos pasajeros son, el origen y el destino, el día y el horario, cuánto equipaje llevan y si viajan menores. Con esos datos definimos cuántas unidades hacen falta y te pasamos el valor antes de que confirmes.",
+            "Si el grupo sale o llega en distintos horarios, o desde distintos lugares, contanoslo: lo conversamos y vemos cómo organizarlo."
+          ]
+        },
+        {
+          "title": "Dentro de Mar del Plata y hacia otras ciudades",
+          "paragraphs": [
+            "Hacemos traslados dentro de la ciudad (hoteles, salones, estudios, terminal y aeropuerto) y viajes hacia otras ciudades de la costa y de la provincia. Consultanos tu destino y te respondemos."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuántas personas puede llevar un traslado grupal?",
+          "a": "Depende del vehículo. Para grupos grandes coordinamos más de una unidad. Contanos cuántos son y te confirmamos."
+        },
+        {
+          "q": "¿Con cuánta anticipación conviene reservar un traslado para un grupo?",
+          "a": "Cuanto antes mejor, sobre todo en temporada y en fechas de mucha demanda. Igual, escribinos: si hay disponibilidad, te lo resolvemos."
+        },
+        {
+          "q": "¿Pueden buscar al grupo en distintos lugares?",
+          "a": "Se puede coordinar. Pasanos los puntos de encuentro y los horarios y te decimos cómo organizarlo."
+        },
+        {
+          "q": "¿Cómo se cotiza un traslado grupal?",
+          "a": "Por WhatsApp. Con la cantidad de pasajeros, el origen, el destino, el día y el horario te pasamos el valor antes de confirmar."
+        }
+      ],
+      "whatsappMessage": "¡Hola! Quiero cotizar un traslado grupal en Mar del Plata.",
+      "related": ["traslados-para-eventos-mar-del-plata", "traslados-al-aeropuerto"]
+    },
+    {
+      "slug": "traslados-al-aeropuerto",
+      "navLabel": "Traslados al aeropuerto",
+      "metaTitle": "Traslados al aeropuerto desde Mar del Plata",
+      "metaDescription": "Traslados desde Mar del Plata al aeropuerto de Ezeiza y a Aeroparque, ida y vuelta, con el horario coordinado según tu vuelo. Cotizá por WhatsApp.",
+      "serviceType": "Traslados a aeropuertos de Buenos Aires",
+      "eyebrow": "Ezeiza y Aeroparque",
+      "h1": "Traslados al aeropuerto desde Mar del Plata",
+      "intro": [
+        "Ir de Mar del Plata a los aeropuertos de Buenos Aires es un viaje largo, de alrededor de 400 km. Por eso conviene dejarlo coordinado: te buscamos donde nos indiques y planificamos la salida según el horario de tu vuelo.",
+        "Hacemos traslados al Aeropuerto Internacional de Ezeiza y a Aeroparque Jorge Newbery, y también el regreso, para que llegues a Mar del Plata sin tener que resolver cómo volver."
+      ],
+      "highlights": [
+        { "icon": "Plane", "title": "Ezeiza y Aeroparque", "text": "Traslados a los dos aeropuertos de Buenos Aires, de ida y de vuelta." },
+        { "icon": "Clock", "title": "Salida según tu vuelo", "text": "Acordamos el horario de antemano y planificamos la salida con margen." },
+        { "icon": "Luggage", "title": "Equipaje a bordo", "text": "Nos decís cuántas valijas llevás y mandamos el vehículo que entra." }
+      ],
+      "sections": [
+        {
+          "title": "Ezeiza o Aeroparque: cuál es el tuyo",
+          "paragraphs": [
+            "En general, Ezeiza recibe los vuelos internacionales y Aeroparque los vuelos de cabotaje y regionales. Si tenés dudas, fijate la terminal que figura en tu pasaje y escribinos: lo confirmamos con vos antes de cotizar."
+          ]
+        },
+        {
+          "title": "Cómo planificamos la salida",
+          "paragraphs": [
+            "El horario de salida se acuerda según el horario de tu vuelo. Para vuelos internacionales conviene prever más margen, y para viajes de madrugada o en temporada, reservar con más anticipación. Cuando nos pasás los datos de tu vuelo, te sugerimos a qué hora salir."
+          ]
+        },
+        {
+          "title": "Qué necesitamos para cotizar",
+          "bullets": [
+            "El punto de salida en Mar del Plata: hotel, casa, departamento o terminal.",
+            "El aeropuerto de destino: Ezeiza o Aeroparque.",
+            "El día y el horario de tu vuelo.",
+            "La cantidad de pasajeros y de valijas, y si viajan menores."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuánto tiempo antes tengo que salir de Mar del Plata?",
+          "a": "Depende del horario del vuelo, del tráfico y de la época del año. Cuando nos pasás los datos de tu vuelo, te sugerimos el horario de salida con margen."
+        },
+        {
+          "q": "¿Hacen el traslado de vuelta desde el aeropuerto?",
+          "a": "Sí, también coordinamos el regreso. Pasanos el día y la hora de llegada de tu vuelo y lo organizamos."
+        },
+        {
+          "q": "¿Cuánto equipaje puedo llevar?",
+          "a": "Decinos cuántas valijas y bolsos llevás cuando pedís la cotización, así mandamos el vehículo adecuado."
+        },
+        {
+          "q": "¿Cómo reservo el traslado?",
+          "a": "Escribinos por WhatsApp o completá el formulario de la página principal. Te respondemos con el valor y, una vez confirmado, coordinamos el punto y el horario de encuentro."
+        }
+      ],
+      "whatsappMessage": "¡Hola! Quiero cotizar un traslado al aeropuerto (Ezeiza o Aeroparque) desde Mar del Plata.",
+      "related": ["traslados-aeropuerto-mar-del-plata", "traslados-grupales-mar-del-plata"]
+    },
+    {
+      "slug": "traslados-aeropuerto-mar-del-plata",
+      "navLabel": "Aeropuerto de Mar del Plata",
+      "metaTitle": "Traslados al Aeropuerto de Mar del Plata",
+      "metaDescription": "Traslados al Aeropuerto Astor Piazzolla de Mar del Plata: te llevamos y te buscamos, con el horario coordinado según tu vuelo. Cotizá por WhatsApp.",
+      "serviceType": "Traslados al Aeropuerto de Mar del Plata",
+      "eyebrow": "Aeropuerto Astor Piazzolla",
+      "h1": "Traslados al Aeropuerto de Mar del Plata",
+      "intro": [
+        "El Aeropuerto Internacional Astor Piazzolla queda a pocos kilómetros del centro de Mar del Plata. Te llevamos desde tu hotel, casa o departamento y te buscamos cuando aterrizás, con el horario coordinado según tu vuelo.",
+        "Pasanos el día y la hora de tu vuelo por WhatsApp y te respondemos con el valor del traslado."
+      ],
+      "highlights": [
+        { "icon": "Plane", "title": "Salidas y llegadas", "text": "Te llevamos al aeropuerto y te buscamos cuando llegás." },
+        { "icon": "MapPin", "title": "A cualquier punto de la ciudad", "text": "Hoteles, departamentos, la terminal, clínicas, estudios o donde necesites." },
+        { "icon": "Clock", "title": "Horario acordado", "text": "Coordinamos el encuentro según el horario de tu vuelo." }
+      ],
+      "sections": [
+        {
+          "title": "Si salís de Mar del Plata",
+          "paragraphs": [
+            "Te pasamos a buscar por el lugar donde estés y planificamos la salida con margen para que llegues al aeropuerto con tiempo. Nos decís el horario del vuelo, la cantidad de pasajeros y de valijas, y lo dejamos coordinado."
+          ]
+        },
+        {
+          "title": "Si aterrizás en Mar del Plata",
+          "paragraphs": [
+            "Avisanos el horario de llegada de tu vuelo y coordinamos dónde encontrarnos. Si tu vuelo cambia de horario, escribinos apenas lo sepas y vemos cómo ajustarlo."
+          ]
+        },
+        {
+          "title": "Si tu viaje sigue después del aeropuerto",
+          "paragraphs": [
+            "Desde el aeropuerto también hacemos viajes a otras ciudades de la costa, como Miramar, Villa Gesell o Pinamar. Consultanos el trayecto que necesitás."
+          ]
+        },
+        {
+          "title": "¿Volás desde Ezeiza o Aeroparque?",
+          "paragraphs": [
+            "Para viajes desde Mar del Plata a los aeropuertos de Buenos Aires tenemos una página aparte, con todo lo que necesitás saber."
+          ],
+          "link": { "slug": "traslados-al-aeropuerto", "label": "Traslados a Ezeiza y Aeroparque" }
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuánto cuesta el traslado al Aeropuerto de Mar del Plata?",
+          "a": "El valor depende del punto de salida o de destino y de la cantidad de pasajeros. Te lo pasamos por WhatsApp antes de confirmar el viaje."
+        },
+        {
+          "q": "¿Me pueden buscar cuando aterrizo?",
+          "a": "Sí, coordinamos el encuentro según el horario de llegada de tu vuelo. Pasanos el día y la hora y lo organizamos."
+        },
+        {
+          "q": "¿Qué pasa si mi vuelo cambia de horario?",
+          "a": "Avisanos apenas lo sepas por WhatsApp y vemos cómo ajustar el traslado."
+        },
+        {
+          "q": "¿Con cuánta anticipación conviene reservar?",
+          "a": "Cuanto antes mejor, sobre todo en temporada y para vuelos de madrugada. Igual, escribinos: si hay disponibilidad, te lo resolvemos."
+        }
+      ],
+      "whatsappMessage": "¡Hola! Quiero cotizar un traslado al Aeropuerto de Mar del Plata.",
+      "related": ["traslados-al-aeropuerto", "traslados-grupales-mar-del-plata"]
+    },
+    {
+      "slug": "traslados-para-eventos-mar-del-plata",
+      "navLabel": "Traslados para eventos",
+      "metaTitle": "Traslados para eventos en Mar del Plata",
+      "metaDescription": "Traslados grupales para eventos en Mar del Plata: casamientos, fiestas, recitales y congresos. Te dejamos en la puerta y te buscamos a la salida.",
+      "serviceType": "Traslados grupales para eventos",
+      "eyebrow": "Casamientos, fiestas y espectáculos",
+      "h1": "Traslados grupales para eventos en Mar del Plata",
+      "intro": [
+        "Ir a un evento en grupo es mejor cuando nadie tiene que preocuparse por el auto, el estacionamiento o cómo volver. Coordinamos traslados grupales para eventos en Mar del Plata: te dejamos en la puerta y te buscamos a la salida, con el horario de ida y de vuelta acordado de antemano.",
+        "Contanos qué evento es, cuántos van y desde dónde salen, y te respondemos por WhatsApp con la cotización."
+      ],
+      "highlights": [
+        { "icon": "Route", "title": "Ida y vuelta coordinadas", "text": "Definimos de antemano el horario de salida y el de regreso." },
+        { "icon": "Users", "title": "Grupos de varios tamaños", "text": "Si son más de los que entran en un vehículo, coordinamos más de una unidad." },
+        { "icon": "CalendarCheck", "title": "Reservá con anticipación", "text": "En fechas de mucha demanda conviene agendar el traslado apenas tengas el evento confirmado." }
+      ],
+      "sections": [
+        {
+          "title": "Para qué eventos",
+          "bullets": [
+            "Casamientos y fiestas: invitados, familia y novios, hacia el salón y de regreso.",
+            "Recitales y espectáculos.",
+            "Congresos, jornadas y eventos de empresas.",
+            "Cumpleaños y celebraciones de grupos de amigos o familias."
+          ]
+        },
+        {
+          "title": "Cómo se organiza el traslado",
+          "paragraphs": [
+            "Para cotizar necesitamos el nombre o el tipo de evento, el lugar, el día y el horario de inicio, cuántas personas viajan y desde dónde salen. Con eso definimos la hora de salida, cuántas unidades hacen falta y a qué hora los buscamos al terminar.",
+            "Si el horario de salida del evento puede cambiar, o si el grupo se reparte entre varios puntos de encuentro, avisanos y lo conversamos para ver cómo organizarlo."
+          ]
+        },
+        {
+          "title": "Sin estacionamiento ni preocupaciones",
+          "paragraphs": [
+            "Con un traslado grupal nadie tiene que manejar ni buscar dónde dejar el auto, y todos llegan y vuelven juntos. Es una buena opción para eventos con muchos invitados o en zonas donde estacionar es complicado."
+          ]
+        },
+        {
+          "title": "Si necesitás un traslado grupal que no es para un evento",
+          "paragraphs": [
+            "Para grupos que viajan por trabajo, turismo o traslados entre ciudades, mirá nuestra página de traslados grupales."
+          ],
+          "link": { "slug": "traslados-grupales-mar-del-plata", "label": "Traslados grupales en Mar del Plata" }
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Pueden dejarnos en el evento y buscarnos a la salida?",
+          "a": "Sí, coordinamos la ida y la vuelta. Pasanos el horario de inicio y el de fin estimado del evento y acordamos cuándo los buscamos."
+        },
+        {
+          "q": "¿Cuántas personas puede llevar el traslado?",
+          "a": "Depende del vehículo. Para grupos grandes coordinamos más de una unidad. Contanos cuántos van y te confirmamos."
+        },
+        {
+          "q": "¿Qué pasa si el evento termina más tarde de lo previsto?",
+          "a": "Avisanos lo antes posible por WhatsApp y vemos cómo ajustar el horario de regreso."
+        },
+        {
+          "q": "¿Con cuánta anticipación conviene reservar?",
+          "a": "Cuanto antes mejor, sobre todo en temporada y en fechas de mucha demanda. Igual, escribinos: si hay disponibilidad, te lo resolvemos."
+        },
+        {
+          "q": "¿Cómo se cotiza un traslado para un evento?",
+          "a": "Por WhatsApp. Con el tipo de evento, el lugar, el día, el horario y la cantidad de personas te pasamos el valor antes de confirmar."
+        }
+      ],
+      "whatsappMessage": "¡Hola! Quiero cotizar un traslado grupal para un evento en Mar del Plata.",
+      "related": ["traslados-grupales-mar-del-plata", "traslados-aeropuerto-mar-del-plata"]
+    }
+  ]
+}

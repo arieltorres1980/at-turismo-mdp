@@ -14,7 +14,9 @@
  *
  * Import relativo (sin `@/`) para poder testear con `node --test`.
  */
+import content from "../data/content.json" with { type: "json" };
 import { contact as defaultContact, hasValue } from "./contact.js";
+import { landingPath } from "./landings.js";
 
 /** Tipo schema.org del negocio. D5: `TravelAgency` por default; pasar a `LocalBusiness` si no hay habilitacion. */
 export const BUSINESS_TYPE = "TravelAgency";
@@ -37,10 +39,30 @@ function cleanAreas(areas = []) {
 }
 
 /**
+ * Catalogo de servicios del negocio (`OfferCatalog`), derivado de los servicios
+ * de `content.json`. Sin precios: no hay dato confirmado del cliente.
+ */
+function buildOfferCatalog(services = []) {
+  const items = services
+    .filter((service) => hasValue(service.title))
+    .map((service) => ({
+      "@type": "Offer",
+      itemOffered: compact({
+        "@type": "Service",
+        name: service.title,
+        description: service.text,
+      }),
+    }));
+  if (items.length === 0) return undefined;
+  return { "@type": "OfferCatalog", name: "Servicios de traslado", itemListElement: items };
+}
+
+/**
  * @param {object} [data] contact.json (inyectable para tests)
+ * @param {Array} [services] servicios de content.json (inyectable para tests)
  * @returns {object} objeto JSON-LD con `@context` y `@graph`
  */
-export function buildJsonLd(data = defaultContact) {
+export function buildJsonLd(data = defaultContact, services = content.services) {
   const siteUrl = data.siteUrl;
   const businessId = `${siteUrl}/#business`;
   const websiteId = `${siteUrl}/#website`;
@@ -74,6 +96,7 @@ export function buildJsonLd(data = defaultContact) {
     address: hasAddress ? address : undefined,
     areaServed: areas,
     openingHours: data.openingHours,
+    hasOfferCatalog: buildOfferCatalog(services),
     sameAs,
   });
 
@@ -87,6 +110,56 @@ export function buildJsonLd(data = defaultContact) {
   };
 
   return { "@context": "https://schema.org", "@graph": [business, website] };
+}
+
+/**
+ * JSON-LD de una landing de servicio: `WebPage`, `BreadcrumbList` y `Service`
+ * enlazados por `@id` al negocio y al sitio de `buildJsonLd`. Sin precios,
+ * valoraciones ni `FAQPage` (ver el encabezado del archivo).
+ *
+ * @param {{slug: string, h1: string, metaDescription: string, serviceType: string}} landing
+ * @param {object} [data] contact.json (inyectable para tests)
+ */
+export function buildLandingJsonLd(landing, data = defaultContact) {
+  const siteUrl = data.siteUrl;
+  const url = `${siteUrl}${landingPath(landing.slug)}`;
+  const businessId = `${siteUrl}/#business`;
+  const areas = cleanAreas(data.areaServed).map((name) => ({ "@type": "AdministrativeArea", name }));
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: landing.h1,
+        description: landing.metaDescription,
+        inLanguage: data.locale,
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        breadcrumb: { "@id": `${url}#breadcrumb` },
+        about: { "@id": `${url}#service` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Inicio", item: siteUrl },
+          { "@type": "ListItem", position: 2, name: landing.h1, item: url },
+        ],
+      },
+      compact({
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: landing.h1,
+        serviceType: landing.serviceType,
+        description: landing.metaDescription,
+        url,
+        provider: { "@id": businessId },
+        areaServed: areas,
+      }),
+    ],
+  };
 }
 
 /** Serializa para un <script>: escapa `<` (y separadores de linea) para que nada cierre el tag. */

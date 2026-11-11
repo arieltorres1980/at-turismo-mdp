@@ -207,3 +207,23 @@ porque `node --test` no resuelve el alias de `jsconfig.json`. En los componentes
 - Los colores se usan por **token** (`bg-brand-navy`), nunca con el hex suelto en el JSX.
 - Nada de entidades sin escapar en JSX: `&quot;`, `&apos;`, `&gt;`.
 - Mínimo código necesario: no se agregan features que nadie pidió.
+
+## 8. Landings de servicio y eventos de conversion
+
+**Landings** (`/traslados-grupales-mar-del-plata`, `/traslados-al-aeropuerto`,
+`/traslados-aeropuerto-mar-del-plata`, `/traslados-para-eventos-mar-del-plata`): el texto vive en `src/data/landings.json`, la
+plantilla en `src/components/landing/LandingPage.jsx` y cada ruta es una carpeta fija
+`src/app/<slug>/page.js` (no hay ruta dinamica). Para sumar una: agregar el objeto al JSON,
+crear la carpeta con el mismo slug y correr `npm test` (`tests/landings.test.mjs` valida
+slug, carpeta, largo de title/description, relacionadas y que no haya telefonos a mano).
+El sitemap y el footer las toman solos. No se escriben precios, tiempos ni coberturas que el
+cliente no haya confirmado. `FAQPage` sigue sin emitirse (ver `src/lib/jsonld.js`).
+
+**Eventos de conversion** (`src/lib/analytics.js`, montados por `AnalyticsEvents` en el
+layout) empujan al `dataLayer` de GTM: `whatsapp_click`, `phone_click` y `quote_submit`, con
+`page_path`. En GTM hay que crear un activador "Evento personalizado" por cada nombre y una
+etiqueta de evento de GA4 que lo envie; despues se marcan como evento clave en GA4
+(Administrar > Eventos). GTM solo se carga con `VERCEL_ENV=production`.
+
+Las anclas de navbar y footer llevan prefijo `/` (`navItems(content, eventos, "/")`) para
+funcionar tambien desde las landings.

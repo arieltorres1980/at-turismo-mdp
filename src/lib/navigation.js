@@ -10,6 +10,9 @@ import content from "../data/content.json" with { type: "json" };
  *   - eventos: si la fuente activa (la Google Sheet o, sin hoja configurada,
  *     `events.json`) no tiene ningun evento.
  *
+ * `base` es el prefijo de las anclas: `""` en la home y `"/"` en el layout, para
+ * que los links funcionen tambien desde las landings (`/#servicios`).
+ *
  * `eventos` es obligatorio en la practica: lo pasa `app/layout.js` con el
  * resultado de `getEvents()`, la MISMA lista que recibe la seccion. Si no se
  * pasa nada el link no existe, que es el estado seguro (nunca un link a una
@@ -21,22 +24,25 @@ import content from "../data/content.json" with { type: "json" };
  * menu aunque la seccion se oculte. Por eso la planilla pide borrar las filas
  * pasadas.
  */
-export function navItems(data = content, eventos = []) {
+export function navItems(data = content, eventos = [], base = "") {
   const items = [
-    { href: "#servicios", label: "Servicios" },
-    { href: "#como-funciona", label: "Cómo funciona" },
+    { href: `${base}#servicios`, label: "Servicios" },
+    { href: `${base}#como-funciona`, label: "Cómo funciona" },
   ];
 
   if (Array.isArray(eventos) && eventos.length > 0) {
-    items.push({ href: "#eventos", label: "Eventos" });
+    items.push({ href: `${base}#eventos`, label: "Eventos" });
   }
 
-  items.push({ href: "#por-que", label: "Por qué elegirnos" });
+  items.push({ href: `${base}#por-que`, label: "Por qué elegirnos" });
 
   if (Array.isArray(data.testimonials) && data.testimonials.length > 0) {
-    items.push({ href: "#opiniones", label: "Opiniones" });
+    items.push({ href: `${base}#opiniones`, label: "Opiniones" });
   }
 
-  items.push({ href: "#faq", label: "Preguntas" }, { href: "#cotizar", label: "Cotizar" });
+  items.push(
+    { href: `${base}#faq`, label: "Preguntas" },
+    { href: `${base}#cotizar`, label: "Cotizar" },
+  );
   return items;
 }

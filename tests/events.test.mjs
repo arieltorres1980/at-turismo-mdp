@@ -88,3 +88,8 @@ test("buildEventUrl queda muy por debajo del presupuesto de la URL de WhatsApp",
   assert.equal(parsed.origin + parsed.pathname, "https://wa.me/5492235719924");
   assert.ok(url.length < 2000, `la URL mide ${url.length} caracteres`);
 });
+
+test("con base, las anclas de la navegacion apuntan a la home (sirven desde las landings)", () => {
+  const hrefs = navItems(undefined, [], "/").map((i) => i.href);
+  assert.deepEqual(hrefs, ["/#servicios", "/#como-funciona", "/#por-que", "/#faq", "/#cotizar"]);
+});

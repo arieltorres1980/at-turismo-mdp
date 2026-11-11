@@ -1,4 +1,5 @@
 import { MapPin, Phone } from "lucide-react";
+import Link from "next/link";
 
 import Container from "@/components/ui/Container";
 import CurrentYear from "@/components/ui/CurrentYear";
@@ -6,6 +7,7 @@ import Logo from "@/components/ui/Logo";
 import { InstagramIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
 import content from "@/data/content.json";
 import { contact, emailHref, hasValue, instagramUrl, telHref, waLink } from "@/lib/contact";
+import { landingPath, landings } from "@/lib/landings";
 
 const LINK = "text-brand-mist transition-colors hover:text-white";
 
@@ -41,6 +43,18 @@ export default function Footer({ items = [] }) {
                   <a href={item.href} className={LINK}>
                     {item.label}
                   </a>
+                </li>
+              ))}
+            </ul>
+            <h2 className="mt-8 text-sm font-semibold tracking-[0.14em] text-white uppercase">
+              Traslados
+            </h2>
+            <ul className="mt-4 space-y-2 text-sm">
+              {landings.map((landing) => (
+                <li key={landing.slug}>
+                  <Link href={landingPath(landing.slug)} className={LINK}>
+                    {landing.navLabel}
+                  </Link>
                 </li>
               ))}
             </ul>

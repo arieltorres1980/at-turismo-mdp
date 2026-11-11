@@ -8,6 +8,7 @@ import { WhatsAppIcon } from "@/components/ui/BrandIcons";
 import content from "@/data/content.json";
 import { contact } from "@/lib/contact";
 import useClientValue from "@/lib/useClientValue";
+import { EVENTOS, pushEvent } from "@/lib/analytics";
 import { openExternal } from "@/lib/openExternal";
 import {
   MAX_NOMBRE,
@@ -108,6 +109,9 @@ export default function QuoteForm() {
 
     setErrors({});
     setErrorFields([]);
+
+    // Conversion principal del sitio: el envio valido del formulario (sin datos personales).
+    pushEvent(EVENTOS.cotizacion, { page_path: window.location.pathname });
 
     const url = buildQuoteUrl(payload, { businessName: contact.businessName });
     // El fallback solo aparece si la pestana REALMENTE no se abrio: ver

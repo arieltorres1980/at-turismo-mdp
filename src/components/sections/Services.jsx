@@ -1,8 +1,11 @@
+import Link from "next/link";
+
 import Icon from "@/components/ui/Icon";
 import Reveal from "@/components/ui/Reveal";
 import Section from "@/components/ui/Section";
 import SectionHeading from "@/components/ui/SectionHeading";
 import content from "@/data/content.json";
+import { landingPath, landings } from "@/lib/landings";
 
 const ID = "servicios";
 
@@ -34,6 +37,21 @@ export default function Services() {
           </Reveal>
         ))}
       </ul>
+
+      <nav aria-label="Más información sobre cada traslado" className="mt-10">
+        <ul className="flex flex-wrap justify-center gap-3">
+          {landings.map((landing) => (
+            <li key={landing.slug}>
+              <Link
+                href={landingPath(landing.slug)}
+                className="inline-flex rounded-full border-2 border-brand-navy px-5 py-2.5 text-sm font-semibold text-brand-navy transition-colors hover:bg-brand-navy hover:text-white sm:text-base"
+              >
+                {landing.navLabel}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
     </Section>
   );
 }

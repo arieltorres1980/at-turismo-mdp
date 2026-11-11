@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
+import Link from "next/link";
 
 import Container from "@/components/ui/Container";
 import Logo from "@/components/ui/Logo";
@@ -37,8 +38,8 @@ export default function Navbar({ items = [], businessName, whatsappHref, ctaLabe
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-brand-black/95 backdrop-blur supports-[backdrop-filter]:bg-brand-black/80">
       <Container className="flex h-16 items-center justify-between gap-3 sm:h-20">
-        <a
-          href="#inicio"
+        <Link
+          href="/"
           className="flex items-center gap-2 rounded-lg sm:gap-3"
           aria-label={`${businessName} — ir al inicio`}
         >
@@ -46,7 +47,7 @@ export default function Navbar({ items = [], businessName, whatsappHref, ctaLabe
           <span className="font-display text-sm leading-tight font-bold text-white sm:text-base">
             {businessName}
           </span>
-        </a>
+        </Link>
 
         <nav aria-label="Principal" className="hidden items-center gap-1 lg:flex">
           {items.map((item) => (
